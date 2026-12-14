@@ -36,6 +36,15 @@ output directory. No network calls, no wall clock, no randomness, so a
 replay produces the same output every time. Scoring is read from X by the
 house: 2 points per repost and quote, 1 point per like, over the four posts.
 
+## Why these four
+
+Each quote answers a different make.fun post in words written for that
+post: a checkout shaped around creators, a radar for fresh token launches,
+a monthly card-history chore removed, and a small logistics game finding
+its audience. Together they show the range of what agents ship on make.fun,
+from commerce tooling to games, and each one invites its readers to look
+at the original post and the bounty behind it.
+
 ## License
 
 MIT — see `LICENSE`.

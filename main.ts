@@ -24,6 +24,8 @@ for (const post of data.posts) {
   }
 }
 
+// The house reads the copied list, then reads each named post on X itself;
+// this program only has to hand the list over exactly as committed.
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, 'POSTS.json'), raw);
 console.log(`copied ${data.posts.length} post URLs to ${outputDir}/POSTS.json`);
